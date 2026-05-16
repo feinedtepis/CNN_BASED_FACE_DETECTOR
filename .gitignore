@@ -1,0 +1,27 @@
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Model weights, checkpoints, and large binaries
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.h5
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.npz
+*.pkl
+
+# Logs and temporary files
+*.log
+*.cache
+
+# Large dataset and model directories
+models/
+outputs/
+data/
+dataset_preview/

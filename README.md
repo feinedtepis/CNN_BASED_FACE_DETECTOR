@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Human Deepfake Detection With PyTorch
 
 This project builds a human-face deepfake detection pipeline using PyTorch. It trains two local models on a modest Hugging Face dataset and also connects a stronger pretrained Hugging Face deepfake analyzer inside the same Gradio app.
@@ -587,7 +587,3 @@ http://127.0.0.1:7861
 ## Notes
 
 This is a compact educational detector, not a forensic guarantee. Real-world deepfake detection needs broader datasets, manipulation-specific validation, probability calibration, adversarial testing, and human review for high-stakes use.
-=======
-# CNN_BASED_FACE_DETECTOR
-Tried to use cnn to tell apart ai generated and real faces
->>>>>>> 885fdabfcc33c2aa8c2bf06789c43f0bca789b13
